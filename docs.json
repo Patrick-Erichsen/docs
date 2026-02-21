@@ -71,7 +71,7 @@
     "global": {
       "anchors": [
         {
-          "anchor": "Documentation",
+          "anchor": "Docs",
           "href": "https://mintlify.com/docs",
           "icon": "book-open-cover"
         },
